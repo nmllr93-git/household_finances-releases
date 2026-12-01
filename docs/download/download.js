@@ -13,7 +13,7 @@
     const W = files.win, MA = files.macArm, MI = files.macIntel, A = files.apk, LA = files.linuxAppImage, LD = files.linuxDeb;
     const set = (title, desc, buttons, steps) => { $('title').textContent = title; $('desc').textContent = desc; $('btns').replaceChildren(...buttons); $('steps').textContent = steps || ''; };
     if (os === 'windows') set('Larenest for Windows', `Version ${files.desktopVer || ''} · Windows 10 or 11`, [btn(W || PAGE, 'Download for Windows')],
-      'Open the downloaded file to install. If Windows SmartScreen warns about an unknown app, choose “More info”, then “Run anyway”. Later updates install from inside the app.');
+      'Larenest isn’t code-signed yet, so Windows won’t recognize the publisher — that’s expected for a new app and isn’t a sign anything is wrong. Open the downloaded file to install; if SmartScreen warns about an unknown app, choose “More info”, then “Run anyway”. Later updates install from inside the app.');
     else if (os === 'mac') {
       // Browsers don't reliably say which kind of Mac this is, so offer both, newest kind first
       set('Larenest for Mac', `Version ${files.desktopVer || ''} · macOS 12 or newer`, [btn(MA || PAGE, 'Apple Silicon (M1 or newer)'), btn(MI || PAGE, 'Intel Mac', true)],
