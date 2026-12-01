@@ -35,44 +35,48 @@
   <p class="lead">Recent Larenest releases. The full history is in the <a href="https://github.com/nmllr93-git/household_finances-releases/releases">release notes on GitHub</a>.</p>
 
   <div class="release">
-    <span class="plat">Desktop 1.0.43 &middot; Android 1.6.26</span>
-    <h2>Dashboard layout and the receipt inbox camera</h2>
+    <span class="plat">Desktop 1.0.42–1.0.43 &middot; Android 1.6.25–1.6.26</span>
+    <h2>Receipt camera and inbox</h2>
     <ul>
+      <li>Snap a receipt before its transaction even arrives; correct the scanned vendor, total and tip, or choose an existing photo or PDF</li>
+      <li>Confident single matches attach automatically; anything else waits in a review list</li>
+      <li>Choose an optional category and business for a receipt; matching transactions flag differences for review</li>
       <li>Everything's default section order now follows the tabs; customized layouts are kept</li>
-      <li>Choose how many transactions to show initially on each device</li>
-      <li>Take a receipt photo with the camera or choose an existing photo or PDF, and see it before saving</li>
-      <li>Choose an optional category and business for a receipt; matching transactions use those choices and flag differences for review</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <span class="plat">Desktop 1.0.42 &middot; Android 1.6.25</span>
-    <h2>Save a receipt before its transaction arrives</h2>
-    <ul>
-      <li>Snap a receipt and save it right away; correct the scanned vendor, total and tip</li>
-      <li>Confident single matches to a later transaction attach automatically; anything else waits in a review list</li>
     </ul>
   </div>
 
   <div class="release">
     <span class="plat">Desktop 1.0.40–1.0.41 &middot; Android 1.6.21–1.6.24</span>
-    <h2>Bulk edit, app imports, investment returns</h2>
+    <h2>Bulk edit, importing from other apps, investment returns</h2>
     <ul>
       <li>Bulk edit transactions: select several and set category, tag, type or hide them at once</li>
       <li>Move from Mint, Monarch, YNAB or Empower &mdash; import their export as is, with categories, tags and notes kept</li>
-      <li>Investment returns net of your own deposits and withdrawals</li>
-      <li>Donations category, filed automatically and counted in the tax summary</li>
+      <li>Investment returns net of your own deposits and withdrawals; new Donations category counted in the tax summary</li>
+      <li>Fixed: an investment account without a new statement yet stays in totals using its last known balance; clearer shared-account arrows; QR scan and connect-screen fixes on Android and iPhone</li>
     </ul>
   </div>
 
   <div class="release">
-    <span class="plat">Desktop 1.0.39 &middot; Android 1.6.19</span>
-    <h2>Spending pace alerts and better CSV import</h2>
+    <span class="plat">Desktop 1.0.36–1.0.39 &middot; Android 1.6.16–1.6.20</span>
+    <h2>Spending alerts, merging categories, PDF receipts</h2>
     <ul>
       <li>A heads-up when a category is running well ahead of its usual month</li>
+      <li>Merge categories that mean the same thing (like Health/Medical and Health/medical), with Undo</li>
+      <li>Receipts can now be PDFs (e-receipts and invoices), not just photos</li>
       <li>CSV import reads more bank files: semicolon/tab-separated, comma decimals, day-first dates</li>
-      <li>Pending transactions from bank sync shown separately, never double-counted</li>
-      <li>Accessibility pass: every form field has a name screen readers can read out</li>
+      <li>Pending transactions from bank sync shown separately, never double-counted; accessibility pass for screen readers</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <span class="plat">Desktop 1.0.32–1.0.35 &middot; Android 1.6.12–1.6.15</span>
+    <h2>Possible duplicates, year in review, app lock</h2>
+    <ul>
+      <li>Possible-duplicate detection when bank sync brings in a purchase already there from a statement or typed by hand</li>
+      <li>Year in review: savings rate by month, net worth over the year, top vendors</li>
+      <li>Subscriptions catches slow price creep and reminds you to cancel or review one</li>
+      <li>App lock on phones: a PIN, plus fingerprint or Face ID</li>
+      <li>Logins: the server owner can see and manage everyone who can sign in; copy settings between dashboards; notes on transactions</li>
     </ul>
   </div>
 
@@ -83,6 +87,60 @@
       <li>Mark transactions as business, one at a time, in bulk, or with a rule</li>
       <li>IRS Schedule C lines, quarterly estimated taxes, mileage log, home office deduction</li>
       <li>Download a tax packet (ZIP) for your tax preparer</li>
+      <li>Mac app signed and notarized by Apple, so it opens without a warning</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <span class="plat">Desktop 1.0.27–1.0.30 &middot; Android 1.6.9–1.6.10</span>
+    <h2>Linux, Docker, arrangeable tiles, data encryption</h2>
+    <ul>
+      <li>Linux desktop app (AppImage, .deb) and a Docker image or one-line installer for a home server</li>
+      <li>Optional data-folder encryption, with a one-time recovery key</li>
+      <li>Tiles now show charts per tab, and Arrange lets you move, resize, add or remove them</li>
+      <li>Your own custom reports; cash forecast out to 2 years ahead</li>
+      <li>Statement math check on import, undo-able import history, backup health checks</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <span class="plat">Desktop 1.0.24–1.0.26 &middot; Android 1.6.4–1.6.8</span>
+    <h2>New look, phone widgets, vehicle values</h2>
+    <ul>
+      <li>New Larenest look (logo and warm colors)</li>
+      <li>Phone home-screen widgets: budget &amp; bills, investments, markets, bills &amp; subscriptions</li>
+      <li>Vehicle values follow a realistic age curve instead of a flat percentage</li>
+      <li>Encrypted connections on your home network (HTTPS), paired with a QR code</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <span class="plat">Desktop 1.0.17–1.0.23 &middot; Android 1.5.0–1.6.3</span>
+    <h2>Renamed to Larenest, bank sync guide, cloud backups</h2>
+    <ul>
+      <li>The app is renamed to Larenest, with a new icon; settings and data carry over, nothing to move</li>
+      <li>Step-by-step bank sync setup guide, from signing up to connecting your bank</li>
+      <li>Cloud backups to OneDrive, iCloud Drive, Google Drive or Dropbox, found automatically</li>
+      <li>Settings reorganized into sections; sharing and account-list fixes</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <span class="plat">Desktop 1.0.10–1.0.16 &middot; Android 1.1.0–1.4.4</span>
+    <h2>Planning, Economy, invites, QR connect</h2>
+    <ul>
+      <li>Planning tab: net worth projection, retirement estimate, tax summary</li>
+      <li>Economy: Treasury savings options, exchange rates, economic calendar, stock screener</li>
+      <li>Connect a phone with a QR code; invite someone else into a shared dashboard</li>
+      <li>Weekly email digest; receipt photos on transactions; phone-only mode with no computer needed</li>
+    </ul>
+  </div>
+
+  <div class="release">
+    <span class="plat">Desktop 1.0.4 &middot; Android 1.0.0</span>
+    <h2>First releases</h2>
+    <ul>
+      <li>First Windows desktop and Android releases: budgets, accounts and net worth, in one app you host yourself</li>
     </ul>
   </div>
 
