@@ -67,7 +67,7 @@ Open **[Releases](https://github.com/nmllr93-git/household_finances-releases/rel
 
 - **Windows** (10/11): newest `Desktop …` release → `Household-Finances-Setup-x.y.z.exe`. If SmartScreen warns, choose **More info → Run anyway**. Later updates install from inside the app (**Check for updates**).
 - **Mac** (macOS 12 Monterey or newer): newest `Desktop …` release → `…-mac-arm64.dmg` for Apple Silicon (M1 and newer) or `…-mac-x64.dmg` for Intel Macs. Drag the app into Applications. The Mac app is not signed yet, so the first time go to **System Settings → Privacy & Security → Open Anyway**.
-- **Android** (7.0 or newer): newest `Android …` release → `HouseholdFinances-x.y.z.apk`. Open it on your phone and allow your browser to install apps when asked.
+- **Android** (8.0 or newer): newest `Android …` release → `Larenest-x.y.z.apk`. Open it on your phone and allow your browser to install apps when asked. On Android 7, use [Android 1.6.28](https://github.com/nmllr93-git/household_finances-releases/releases/tag/android-v1.6.28), the last version that runs there.
 - **Any browser:** when a home host is running, open its address on any phone, tablet or computer — iPhone included.
 
 The other files on each release (`latest.yml`, `latest-mac.yml`, `.blockmap`) are used by the app's update check. You can ignore them.

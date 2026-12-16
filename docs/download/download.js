@@ -18,7 +18,7 @@
       // Browsers don't reliably say which kind of Mac this is, so offer both, newest kind first
       set('Larenest for Mac', `Version ${files.desktopVer || ''} · macOS 12 or newer`, [btn(MA || PAGE, 'Apple Silicon (M1 or newer)'), btn(MI || PAGE, 'Intel Mac', true)],
         'Not sure which Mac you have? Apple menu → About This Mac: “Chip” means Apple Silicon, “Processor” means Intel. Drag Larenest into Applications. The first time, open it from System Settings → Privacy & Security → Open Anyway.');
-    } else if (os === 'android') set('Larenest for Android', `Version ${files.androidVer || ''} · Android 7 or newer`, [btn(A || PAGE, 'Download for Android')],
+    } else if (os === 'android') set('Larenest for Android', `Version ${files.androidVer || ''} · Android 8 or newer`, [btn(A || PAGE, 'Download for Android')],
       'Open the downloaded file and allow your browser to install apps when asked. Prefer updates through the Play Store? See the beta opt-in steps below.');
     else if (os === 'linux') set('Larenest for Linux', `Version ${files.desktopVer || ''} · x86-64 and ARM64`, [btn(LA || PAGE, 'AppImage (any distribution)'), btn(LD || PAGE, '.deb (Debian, Ubuntu, Mint)', true), btn('/linux/', 'Server: Docker or installer', true)],
       'AppImage: make it executable (chmod +x) and run it; it updates itself. For a home server, NAS or Raspberry Pi, use Docker or the one-line installer on the Linux page.');
@@ -28,7 +28,7 @@
     const o = [];
     if (os !== 'windows') o.push(card(W || PAGE, 'Windows', 'Windows 10 or 11'));
     if (os !== 'mac') o.push(card(MA || PAGE, 'Mac (Apple Silicon)', 'M1 or newer, macOS 12+'), card(MI || PAGE, 'Mac (Intel)', 'macOS 12+'));
-    if (os !== 'android') o.push(card(A || PAGE, 'Android', 'Android 7 or newer'));
+    if (os !== 'android') o.push(card(A || PAGE, 'Android', 'Android 8 or newer'));
     if (os !== 'linux') o.push(card(LA || PAGE, 'Linux desktop', 'AppImage or .deb'), card('/linux/', 'Linux server', 'Docker, Raspberry Pi, systemd'));
     o.push(card(PAGE, 'All versions', 'Release notes and older versions'));
     $('others').replaceChildren(...o);
