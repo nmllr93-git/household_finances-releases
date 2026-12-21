@@ -51,11 +51,29 @@
   .note { font-size: 13px; color: #5A4E45; margin-top: 10px; }
   section { margin-top: 36px; }
   h2 { font-family: Fraunces, Georgia, serif; font-size: 24px; margin: 0 0 10px; }
+  .hdr { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
+  .hdr nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; font-weight: 500; }
+  .hdr nav a, .foot a { color: #5A4E45; text-decoration: none; }
+  .hdr nav a:hover, .foot a:hover { color: #9C4A2F; text-decoration: underline; }
+  .others { margin-top: 44px; padding-top: 22px; border-top: 1px solid #E6DCD2; }
+  .others h2 { font-size: 20px; }
+  .others ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+  .others li a { display: inline-block; padding: 8px 14px; border: 1px solid #D9CDC1; border-radius: 999px; background: #fff; color: #2A1E17; text-decoration: none; font-size: 15px; }
+  .others li a:hover { border-color: #9C4A2F; color: #9C4A2F; }
+  .foot { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; }
 </style>
 </head>
 <body>
 <main>
-  <a class="top" href="/"><img src="/icon-192.png" width="32" height="32" alt="" style="border-radius:8px">Larenest</a>
+  <header class="hdr">
+    <a class="top" href="/"><img src="/icon-192.png" width="32" height="32" alt="" style="border-radius:8px">Larenest</a>
+    <nav aria-label="Site">
+      <a href="/#features">Features</a>
+      <a href="/#compare">Compare</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/download/">Download</a>
+    </nav>
+  </header>
   <h1>Larenest vs Rocket Money</h1>
   <p class="lead">Rocket Money is free to start, but it's a cloud service that requires an account, and its privacy policy allows sharing your financial data with partner companies. Larenest covers similar ground — budgets, net worth, investments — and keeps everything on devices you own, for free, with nothing shared.</p>
   <div class="row">
@@ -90,6 +108,19 @@
   <div class="row">
     <a class="btn" href="/download/">Download Larenest free</a>
   </div>
+  <nav class="others" aria-label="Other comparisons">
+    <h2>Other comparisons</h2>
+    <ul>
+    <li><a href="/vs/actual/">Larenest vs Actual Budget</a></li>
+    <li><a href="/vs/copilot/">Larenest vs Copilot Money</a></li>
+    <li><a href="/vs/monarch/">Larenest vs Monarch Money</a></li>
+    <li><a href="/vs/ynab/">Larenest vs YNAB</a></li>
+    <li><a href="/vs/mint/">Mint alternative</a></li>
+    </ul>
+  </nav>
+  <footer class="foot">
+    <a href="/">Home</a><a href="/download/">Download</a><a href="/privacy/">Privacy</a><a href="/updates/">What's new</a>
+  </footer>
 </main>
 </body>
 </html>
