@@ -17,7 +17,7 @@
     else if (os === 'mac') {
       // Browsers don't reliably say which kind of Mac this is, so offer both, newest kind first
       set('Larenest for Mac', `Version ${files.desktopVer || ''} · macOS 12 or newer`, [btn(MA || PAGE, 'Apple Silicon (M1 or newer)'), btn(MI || PAGE, 'Intel Mac', true)],
-        'Not sure which Mac you have? Apple menu → About This Mac: “Chip” means Apple Silicon, “Processor” means Intel. Drag Larenest into Applications. The first time, open it from System Settings → Privacy & Security → Open Anyway.');
+        'Not sure which Mac you have? Apple menu → About This Mac: “Chip” means Apple Silicon, “Processor” means Intel. Drag Larenest into Applications. It’s signed and notarized by Apple, so it opens without a security warning.');
     } else if (os === 'android') set('Larenest for Android', `Version ${files.androidVer || ''} · Android 8 or newer`, [btn(A || PAGE, 'Download for Android')],
       'Open the downloaded file and allow your browser to install apps when asked. Prefer updates through the Play Store? See the beta opt-in steps below.');
     else if (os === 'linux') set('Larenest for Linux', `Version ${files.desktopVer || ''} · x86-64 and ARM64`, [btn(LA || PAGE, 'AppImage (any distribution)'), btn(LD || PAGE, '.deb (Debian, Ubuntu, Mint)', true), btn('/linux/', 'Server: Docker or installer', true)],
