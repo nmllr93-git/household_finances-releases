@@ -7,13 +7,16 @@
 <meta name="description" content="Larenest keeps your household's budgets, bills, net worth, investments and planning on devices you own. No account, no ads, no selling your data. Free.">
 <meta property="og:title" content="Larenest: your household's money, on devices you own">
 <meta property="og:description" content="Budgets, bills, net worth, investments and planning. Private by design. Free.">
-<meta property="og:image" content="https://larenest.app/icon-512.png">
+<meta property="og:image" content="https://larenest.app/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Larenest: your household’s whole financial picture, on devices you own. A dashboard with sample data.">
 <meta property="og:url" content="https://larenest.app/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Larenest: your household's money, on devices you own">
 <meta name="twitter:description" content="Budgets, bills, net worth, investments and planning. Private by design. Free.">
-<meta name="twitter:image" content="https://larenest.app/icon-512.png">
+<meta name="twitter:image" content="https://larenest.app/img/share.png">
 <link rel="canonical" href="https://larenest.app/">
 <link rel="icon" href="/icon-192.png">
 <script type="application/ld+json">
@@ -71,8 +74,7 @@
 }
 </script>
 <link rel="apple-touch-icon" href="/icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 body{margin:0}
 a{color:#9C4A2F}a:hover{color:#2A1E17}
@@ -122,29 +124,10 @@ a{color:#9C4A2F}a:hover{color:#2A1E17}
 </div>
 <p style="margin: 0; font-size: 14px; color: #55645F">iPhone: <a href="https://testflight.apple.com/join/T2K2rVsw" style="color: #9C4A2F; font-weight: 600">join the beta on TestFlight</a>. App Store version coming.</p>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; background: #fff; border: 1px solid #DDE3DE; border-radius: 20px; padding: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; box-shadow: 0 24px 48px -24px rgba(18,32,28,.25)" aria-label="Illustration of the dashboard" role="img">
-<div style="grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap">
-<span style="font-size: 13px; font-weight: 600; padding: 8px 12px; border-bottom: 3px solid #9C4A2F">Overview</span>
-<span style="font-size: 13px; color: #55645F; padding: 8px 12px">Budget</span>
-<span style="font-size: 13px; color: #55645F; padding: 8px 12px">Accounts</span>
-<span style="font-size: 13px; color: #55645F; padding: 8px 12px">Planning</span>
-</div>
-<div style="background: #FBF7F1; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 8px">
-<span style="font-size: 13px; color: #55645F; align-self: flex-start">Budget this month</span>
-<svg width="120" height="120" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="46" stroke="#E3E8E4" stroke-width="14" fill="none"></circle><circle cx="60" cy="60" r="46" stroke="#9C4A2F" stroke-width="14" fill="none" stroke-dasharray="190 289" stroke-linecap="round" transform="rotate(-90 60 60)"></circle><line x1="60" y1="4" x2="60" y2="22" stroke="#2A1E17" stroke-width="2" transform="rotate(200 60 60)"></line></svg>
-<span style="font-size: 12px; color: #55645F">│ today &#160; ┆ pace</span>
-</div>
-<div style="background: #FBF7F1; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-size: 13px; color: #55645F">Net worth</span>
-<svg width="100%" height="96" viewBox="0 0 200 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 L30 72 L60 74 L90 58 L120 52 L150 40 L180 30 L200 22" stroke="#9C4A2F" stroke-width="3" fill="none"></path><path d="M0 80 L30 72 L60 74 L90 58 L120 52 L150 40 L180 30 L200 22 L200 96 L0 96Z" fill="#9C4A2F" opacity=".12"></path></svg>
-</div>
-<div style="grid-column: 1 / -1; background: #FBF7F1; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
-<span style="font-size: 13px; color: #55645F">Upcoming bills</span>
-<div style="display: flex; justify-content: space-between; font-size: 14px"><span>Mortgage</span><span style="color: #55645F">due soon</span></div>
-<div style="display: flex; justify-content: space-between; font-size: 14px"><span>Electric</span><span style="color: #55645F">next week</span></div>
-<div style="display: flex; justify-content: space-between; font-size: 14px"><span>Streaming</span><span style="color: #55645F">later this month</span></div>
-</div>
-</div>
+<figure style="flex: 1 1 420px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/img/dashboard.webp" width="1100" height="966" alt="The Larenest dashboard with sample data: a one-sentence summary of the last six months, then rings for cash flow, this month's budget, where the income went, and cash and investments." style="display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid #DDE3DE; box-shadow: 0 24px 48px rgba(42, 30, 23, .14); background: #fff">
+<figcaption style="font-size: 13px; color: #55645F">The real app, with made-up sample data.</figcaption>
+</figure>
 </section>
 
 <section style="background: #2A1E17; color: #FBF7F1">
