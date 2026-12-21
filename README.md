@@ -66,7 +66,7 @@ Want to reach it away from home? Use a VPN to your home network (for example Wir
 Open **[Releases](https://github.com/nmllr93-git/household_finances-releases/releases)** and pick the newest release for your device.
 
 - **Windows** (10/11): newest `Desktop …` release → `Larenest-Setup-x.y.z.exe`. If SmartScreen warns, choose **More info → Run anyway**. Later updates install from inside the app (**Check for updates**).
-- **Mac** (macOS 12 Monterey or newer): newest `Desktop …` release → `…-mac-arm64.dmg` for Apple Silicon (M1 and newer) or `…-mac-x64.dmg` for Intel Macs. Drag the app into Applications. The Mac app is not signed yet, so the first time go to **System Settings → Privacy & Security → Open Anyway**.
+- **Mac** (macOS 12 Monterey or newer): newest `Desktop …` release → `…-mac-arm64.dmg` for Apple Silicon (M1 and newer) or `…-mac-x64.dmg` for Intel Macs. Drag the app into Applications. The Mac app is signed and notarized by Apple, so it opens without a security warning.
 - **Linux**: newest `Desktop …` release → the `.deb` or `.AppImage` for your machine (x86_64/amd64 or arm64). For a home server without a desktop, use the one-line installer (`curl -fsSL https://larenest.app/install.sh | sudo bash`), which checks the download's signature, or Docker (`ghcr.io/nmllr93-git/larenest`).
 - **Android** (8.0 or newer): newest `Android …` release → `Larenest-x.y.z.apk`. Open it on your phone and allow your browser to install apps when asked. On Android 7, use [Android 1.6.28](https://github.com/nmllr93-git/household_finances-releases/releases/tag/android-v1.6.28), the last version that runs there.
 - **Any browser:** when a home host is running, open its address on any phone, tablet or computer — iPhone included.
